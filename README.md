@@ -1,4 +1,4 @@
-> **Not maintained by Nous Research — looking for a maintainer.** This is a standalone copy of the `retaindb` memory provider that still ships inside Hermes Agent under `plugins/memory/retaindb/`. Nous Research does not maintain memory providers, so this repo gets no fixes or releases from Nous and is not listed in the Hermes plugin catalog. Hermes users need do nothing: the bundled provider keeps working. RetainDB or anyone else who wants to own it: see [HANDOFF.md](HANDOFF.md).
+> **Unmaintained — looking for an owner.** Hermes Agent removes its bundled `retaindb` memory provider from core on **October 15, 2026**. This repo is a standalone copy of that provider, kept by Nous Research only so someone can take it over: Nous does not maintain it, publish fixes for it, or list it in the Hermes plugin catalog. We've asked RetainDB to take it over (https://github.com/RetainDB/RetainDB/issues/3). RetainDB or anyone else who wants to own it: open an issue here and we'll help with the handoff (repo transfer or fork, plus the catalog entry that lets `hermes update` move existing users onto your plugin). See [HANDOFF.md](HANDOFF.md).
 
 # RetainDB Memory Provider
 
